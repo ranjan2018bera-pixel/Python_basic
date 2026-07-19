@@ -1,39 +1,39 @@
-print ('Good Morning')
-print ('"Python Course"')
-print ("Hello World")
+# print ('Good Morning')
+# print ('"Python Course"')
+# print ("Hello World")
 
-x = 10
-b = 26.7
-print (type(b))
+# x = 10
+# b = 26.7
+# print (type(b))
 
-decimal = 10.34
+# decimal = 10.34
 
-c = 2 + 3j
-print(type(c))
+# c = 2 + 3j
+# print(type(c))
 
-str1 = "Hello, New String@1234"
-print (str1)
-print(type(str1))
+# str1 = "Hello, New String@1234"
+# print (str1)
+# print(type(str1))
 
-list =["aman", "jaydeep", "ranjan"]
-list.append("rahul")
-print (list)
+# list =["aman", "jaydeep", "ranjan"]
+# list.append("rahul")
+# print (list)
 
-tup = ("1", "2", "3", "2")
-print(tup)
-print(type(tup))
+# tup = ("1", "2", "3", "2")
+# print(tup)
+# print(type(tup))
 
-set1={1,23,43,56,77,98,43}
-print(set1)
+# set1={1,23,43,56,77,98,43}
+# print(set1)
 
-dic1= {
-    "name": "Ranjan Bera",
-    "age": 43,
-    "email": "ranjan2018bera@gmail.com",
-    "mobile No": 9874349520
-}
+# dic1= {
+#     "name": "Ranjan Bera",
+#     "age": 43,
+#     "email": "ranjan2018bera@gmail.com",
+#     "mobile No": 9874349520
+# }
 
- print (dic1)
+#  print (dic1)
 
 dic2= {
     "Company Name" : "NeoGeoInfo Technologies Ltd.",
@@ -58,6 +58,8 @@ dis3 = {
     "Client" : "Bundelkhan Industrial Development Authority",
     "Address": "First Floor, Block A, Kishan Bazar, Talpura, Jhansi, Uttar Pradesh",
     "Service Integrater" : "NeoGeoInfo Technologies Ltd",
+    "Project Lead" : "Samrat Mitra",
+    "Team Lead" : "Shubham Rastogi",
 
 }
 print (dis3)
